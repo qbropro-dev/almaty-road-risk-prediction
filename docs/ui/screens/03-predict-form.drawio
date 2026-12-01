@@ -1,1 +1,87 @@
-<mxfile host="app.diagrams.net"><diagram name="03-predict-form" id="screen-03"><mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="750" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E293B;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="80" y="30" width="700" height="670" as="geometry"/></mxCell><mxCell id="hdr" value="3. Қауіп деңгейін болжау формасы (Т1, Т8)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#2563EB;fontColor=#FFFFFF;fontSize=15;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="1"><mxGeometry x="80" y="30" width="700" height="50" as="geometry"/></mxCell><mxCell id="btn_back" value="← Басты бетке қайту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=12;" vertex="1" parent="1"><mxGeometry x="595" y="40" width="165" height="30" as="geometry"/></mxCell><mxCell id="l1" value="Жол учаскесі (segment_id — тізім):" style="text;html=1;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="120" y="105" width="320" height="25" as="geometry"/></mxCell><mxCell id="f1" value="▼ Әл-Фараби даңғылы (Достық қиылысы)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="130" width="620" height="36" as="geometry"/></mxCell><mxCell id="l2" value="Болжам уақыты (target_time — күн/уақыт таңдағыш):" style="text;html=1;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="120" y="180" width="420" height="25" as="geometry"/></mxCell><mxCell id="f2" value="📅 2026-11-26 08:30 (Қате формат мысалы: 26/11/2026)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="205" width="620" height="36" as="geometry"/></mxCell><mxCell id="v2" value="Қате: Күн/уақыт форматы қате. Дұрыс формат: ЖЖЖЖ-АА-КК СС:ММ (мысалы: 2026-11-26 08:30)." style="text;html=1;align=left;fontColor=#DC2626;fontSize=11;" vertex="1" parent="1"><mxGeometry x="120" y="242" width="620" height="22" as="geometry"/></mxCell><mxCell id="l3" value="Қауіп деңгейі (risk_level — тізім):" style="text;html=1;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="120" y="275" width="300" height="25" as="geometry"/></mxCell><mxCell id="f3" value="▼ Жоғары" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="300" width="300" height="36" as="geometry"/></mxCell><mxCell id="l4" value="Түс коды (color_code — тізім):" style="text;html=1;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="275" width="300" height="25" as="geometry"/></mxCell><mxCell id="f4" value="▼ Қызыл" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1"><mxGeometry x="440" y="300" width="300" height="36" as="geometry"/></mxCell><mxCell id="l5" value="Ескерту хабарламасы (alert_message):" style="text;html=1;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="120" y="350" width="400" height="25" as="geometry"/></mxCell><mxCell id="f5" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="375" width="620" height="60" as="geometry"/></mxCell><mxCell id="v5" value="Қате: Ескерту мәтіні бос болмауы керек. Ескертуді енгізіңіз немесе автоматты мәтін таңдаңыз." style="text;html=1;align=left;fontColor=#DC2626;fontSize=11;" vertex="1" parent="1"><mxGeometry x="120" y="437" width="620" height="22" as="geometry"/></mxCell><mxCell id="btn_save" value="Болжауды сақтау" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#2563EB;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="120" y="500" width="200" height="44" as="geometry"/></mxCell><mxCell id="btn_list" value="Тізімге өту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=13;" vertex="1" parent="1"><mxGeometry x="340" y="500" width="170" height="44" as="geometry"/></mxCell><mxCell id="btn_cancel" value="Артқа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=13;" vertex="1" parent="1"><mxGeometry x="530" y="500" width="130" height="44" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="app.diagrams.net" modified="2026-12-02T00:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="predict-form-wireframe" name="03-predict-form">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Сол жақ: 03. Болжау формасы (тек кіріс өрістері: учаске және уақыт) -->
+        <mxCell id="form_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="440" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="form_header" value="03. Болжау формасы (03-predict-form) | Т1 / Sequence" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="440" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_back" value="← Басты бетке қайту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="160" height="34" as="geometry" />
+        </mxCell>
+
+        <!-- Өріс 1: Учаске -->
+        <mxCell id="lbl_road" value="Жол участогы / Учаске (міндетті өріс):" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="175" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="inp_road" value="Тізімнен учаскені таңдаңыз (мыс.: Әл-Фараби даңғ., 15)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="80" y="204" width="400" height="42" as="geometry" />
+        </mxCell>
+
+        <!-- Өріс 2: Уақыт -->
+        <mxCell id="lbl_time" value="Күн және уақыт (міндетті өріс):" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="268" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="inp_time" value="2026-12-01 18:30" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="80" y="297" width="400" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hint_time" value="Үлгі: ЖЖЖЖ-АА-КК СС:ММ (мысалы: 2026-12-01 18:30)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="80" y="342" width="400" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Түсіндірме: risk_level мен color_code формада таңдалмайды -->
+        <mxCell id="note_calc" value="Қауіп деңгейі (risk_level) мен түс кодын (color_code) пайдаланушы таңдамайды — жібергеннен кейін жүйе/модель есептейді." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;spacingRight=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="382" width="400" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- Батырмалар -->
+        <mxCell id="btn_submit" value="Болжауды есептеу" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#005cc5;strokeColor=#003d82;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="80" y="460" width="240" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_home_bottom" value="Басты бет" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#888888;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="335" y="460" width="145" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="err_sample" value="Қате болса: өріс бос немесе формат қате (мысалы: 2026-12-01 18:30)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="80" y="514" width="400" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Көрсеткі: формадан нәтижеге өту -->
+        <mxCell id="arrow_res" value="Жүйе есептейді&#xa;(Sequence)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fillColor=#dae8fc;strokeColor=#2c5aa0;fontStyle=1;" edge="1" parent="1" source="btn_submit" target="res_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Оң жақ: жүйе есептеген нәтиже (risk_level және color_code) -->
+        <mxCell id="res_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="610" y="60" width="440" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="res_header" value="Есептелген нәтиже (Жүйе шығарады)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="610" y="60" width="440" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="res_road" value="Учаске: Әл-Фараби даңғ., 15" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="630" y="122" width="400" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="res_time" value="Уақыт: 2026-12-01 18:30" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="630" y="152" width="400" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="res_risk" value="risk_level (есептелген қауіп деңгейі): Жоғары (High)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="630" y="196" width="400" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="res_color" value="color_code (есептелген түс коды): #D9534F (Қызыл)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="630" y="254" width="400" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_to_list" value="Болжамдар тізіміне өту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="330" width="190" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_res_home" value="Басты бетке қайту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="840" y="330" width="190" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
